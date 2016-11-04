@@ -15,7 +15,7 @@ A *property sheet* is a table that can be used to edit the properties of a Java 
 
 The parameters of this static method include the parent window for the dialog, a *modal* property indicating whether the dialog should be modal, and the object to be edited. When executed, this shows a dialog as shown below:
 
-![Firestarter Property Sheet Example](FirestarterPropertySheet.png)
+![Firestarter Property Sheet Example](wiki/FirestarterPropertySheet.png)
 
 ### Adding PropertySheet's to Other UI Components
 
@@ -32,7 +32,7 @@ If you want to limit what properties are being edited, you can provide a `Predic
             }
         });
 
-![Firestarter Property Sheet Example 2](FirestarterPropertySheet_Filtered.png)
+![Firestarter Property Sheet Example 2](wiki/FirestarterPropertySheet_Filtered.png)
 
 ## Editing Other Property Sets
 
@@ -94,7 +94,7 @@ To use this model, construct a map encoding the expected types, and a second map
 
         PropertySheetDialog.show(this, true, map, new TestPropertyModel(typ, map));
 
-![Firestarter Property Sheet Example 3](FirestarterPropertySheet_Custom.png)
+![Firestarter Property Sheet Example 3](wiki/FirestarterPropertySheet_Custom.png)
 
 ## Creating a Sidebar with Property Sheets
 
@@ -107,4 +107,4 @@ There are a few additional UI classes that can help you construct a sidebar disp
 
 When you add a component to `com.googlecode.blaisemath.util.RollupPanel`, it is displayed inside a collapsible panel. Here is the result:
 
-![MPanel Example](MPanel.png)
+![MPanel Example](wiki/MPanel.png)
